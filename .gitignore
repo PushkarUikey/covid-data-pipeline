@@ -1,0 +1,23 @@
+# Virtual Environment
+venv/
+.venv/
+
+# PyCharm files
+.idea/
+
+# Byte-compiled / optimized files
+__pycache__/
+*.pyc
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+
+# Large data files and downloads
+*.csv
+*.tar.gz
+*.tgz
+*.zip
+
+# Logs
+*.log
